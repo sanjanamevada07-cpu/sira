@@ -11,6 +11,7 @@ const About = () => {
                 </div>
             </section>
 
+
             {/* Content Section */}
             <section className="section-padding">
                 <div style={styles.container}>
